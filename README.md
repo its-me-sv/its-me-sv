@@ -4,7 +4,7 @@
 
 **Full-stack engineer heading into fintech infrastructure.**
 
-I ship whole products: polished React and Next.js frontends, Node.js backends, mobile apps. Now going deeper into payments, ledgers, Go, Rust and distributed systems.
+I ship whole products: polished React and Next.js frontends, Node.js backends, mobile apps. Now going deeper into payments, ledgers, Go and distributed systems.
 
 4x international hackathon winner ($45K+ in prizes, 3 of 4 won solo and pre-AI agents) · Ex founding engineer @ Good Bards (Singapore) · Certified Cassandra developer
 
@@ -21,8 +21,8 @@ I ship whole products: polished React and Next.js frontends, Node.js backends, m
 
 ## 🔨 Currently building
 
-- **A distributed key-value store, from scratch.** The best way I know to learn how databases really work.
-- **Learning Go.** Picking up systems depth one small build at a time.
+- **A distributed key-value store, from scratch.** The best way I know to learn how databases really work. Paused for now while I prep for AWS.
+- **Learning and building with Go.** Shipped [Rajaraja](https://rajaraja.surajvijayan.dev/) along the way. Also reading technical docs from fintech companies on where and how they run Go.
 - **Preparing for the AWS Certified Developer Associate exam.** Closing the gap in my cloud knowledge.
 
 ## 🚀 Top projects
@@ -39,17 +39,17 @@ I ship whole products: polished React and Next.js frontends, Node.js backends, m
 
 ## 🏆 Achievements
 
-**$45K+ in prize money across 4 international hackathons.**
+**$45K+ in prize money across 4 international hackathons, plus 2 academic honours.**
 
-| | Event | Where | Result | Prize |
+| | Achievement | Where & when | What it took | Reward |
 |---|---|---|---|---|
 | 🥇 | Polkadot APAC Edition | Seoul · 2023 | **1st place**, Interfaces & Experiences. 1 of 15 finalists from 1,000+ | **$18,000** |
 | 🥈 | Polkadot Europe Edition | Paris · 2023 | **2nd of 2,400+**, plus a sponsor award for SDK integration | **$11,000** |
 | 🏆 | DataStax AstraDB Build-a-thon | Online · 2022 | **Grand Winner**. 1 of 4 finalists from 2,300+ across 60+ countries | **$9,500** |
 | 🏅 | IOTA Moveathon APAC | Singapore · 2025 | **Community Best Project** + 3rd place, Payments & Consumer Apps | **$7,000** |
+| ⭐ | Star Achiever Award | SVCE, Chennai · 2024 | **The principal's award** for hackathon wins, certifications and an 8.7 CGPA. One of only two given this decade | **Honour** |
+| 🧮 | Kanitham 2021, National Math Symposium | Chennai · 2021 | **Winner**, math modelling, at Dr. M.G.R. University | **Title** |
 
-- ⭐ **Star Achiever Award**, SVCE (2024). The principal's award, one of only two given this decade
-- 🧮 **Winner**, Kanitham 2021 national math-modelling symposium
 - 🔧 **Merged a fix** into a DataStax repo (2022)
 - 📰 **Featured** in Anna Nagar Times and Mogappair Times
 
@@ -118,7 +118,7 @@ I ship whole products: polished React and Next.js frontends, Node.js backends, m
 
 **Languages**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
 **Frontend & mobile**
 
