@@ -10,7 +10,10 @@ I ship whole products: polished React and Next.js frontends, Node.js backends, m
 
 **Open to software engineer (founding or product or core) roles in fintech, payments or Web3.** Remote, or happy to relocate. Say hi at [surajvijay67@gmail.com](mailto:surajvijay67@gmail.com).
 
-🧭 **Just shipped: [Ariadne](https://github.com/its-me-sv/ariadne-fintech-atlas)**, a 3D, source-backed atlas of how payments really move across six markets.
+🆕 **Just shipped**
+- 🕷️ **[Rajaraja](https://rajaraja.surajvijayan.dev/)**, a concurrent Go web crawler that maps a site's internal links for SEO audits
+- 🏴‍☠️ **[Pirate Land v2](https://pirateland.surajvijayan.dev/)**, now with multiplayer, live on Google Play
+- 🧭 **[Ariadne](https://ariadne.surajvijayan.dev/)**, a 3D, source-backed atlas of how payments really move across six markets
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://surajvijayan.dev) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:surajvijay67@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suraj-vijay-32b679224) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/its-me-sv) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/surajvijay67) [![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://surajvijay.hashnode.dev/) [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/surajcpp115) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@surajvijay1937) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@programmersdormitory8643)
 
@@ -19,7 +22,8 @@ I ship whole products: polished React and Next.js frontends, Node.js backends, m
 ## 🔨 Currently building
 
 - **A distributed key-value store, from scratch.** The best way I know to learn how databases really work.
-- **Learning Go and Rust.** Picking up systems depth one small build at a time.
+- **Learning Go.** Picking up systems depth one small build at a time.
+- **Preparing for the AWS Certified Developer Associate exam.** Closing the gap in my cloud knowledge.
 
 ## 🚀 Top projects
 
@@ -30,7 +34,7 @@ I ship whole products: polished React and Next.js frontends, Node.js backends, m
 | **[Subdot](https://github.com/its-me-sv/subdot-frontend)** 🥇🥈 | A Twitter-style social platform on Polkadot. Won Seoul, placed 2nd in Paris | Polkadot, React, TypeScript |
 | **[Zeyphr](https://github.com/SriranganK/zeyphr-frontend)** 🏅 | Payments project at IOTA Moveathon. I led a 4-person team across smart contracts, backend and POS hardware | IOTA, Move |
 | **[Astra DB Navigator](https://github.com/its-me-sv/astra-db-navigator-with-backend)** 🏆 | No-code admin console for AstraDB. A serverless backend keeps credentials out of the browser | React, TypeScript, Netlify Functions, Cassandra |
-| **[Pirate Land](https://its-me-sv.github.io/pirate-land/)** | Battleship, but pirates. Solo-built and live on Google Play | React Native, Expo, Zustand, Reanimated |
+| **[Pirate Land](https://its-me-sv.github.io/pirate-land/)** | Battleship, but pirates. Solo-built, now with multiplayer, live on Google Play | React Native, Expo, Zustand, Reanimated |
 | **[Aneta](https://github.com/its-me-sv/aneta)** | Workforce management. JWT with server-side session kill, Socket.io chat, a 7-table Cassandra schema | React, Node.js, Express, Cassandra |
 
 ## 🏆 Achievements
